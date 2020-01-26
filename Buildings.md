@@ -6,3 +6,7 @@ Armory
 
 Forge/Smith
 
+Apothecary
+
+Barracks
+
