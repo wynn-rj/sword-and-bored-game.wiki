@@ -1,5 +1,14 @@
 # List of all Buildings:
 
+## Template
+**Description**: N/A 
+
+**Requirement**: N/A
+
+**Utility**: N/A
+
+**Upgrades**: N/A
+
 ## Castle
 **Description**:
 
@@ -29,7 +38,7 @@ Forge/Smith
 **Upgrades**: Medicine in unit inventory that can be used mid-combat.
 
 ## Barracks
-**Description**: Used to outfit basic unit classes. 
+**Description**: Builds melee class units. 
 
 **Requirement**: None
 
@@ -37,6 +46,25 @@ Forge/Smith
 
 **Upgrades**: N/A
 
+## Academy
+**Description**: Builds mage / sorcery units.
+
+**Requirement**: Barracks, Library
+
+**Utility**: N/A
+
+**Upgrades**: N/A
+
+## Library
+**Description**: Conduct research / learn abilities
+
+**Requirement**: None
+
+**Utility**: Learn new magic spells / abilities for each class
+
+**Upgrades**: N/A
+
+## 
 
 # Building Tech Tree:
 
