@@ -1,12 +1,24 @@
-List of Buildings:
+# List of all Buildings:
 
-Castle
+## Castle
+**Description**:
+**Requirement**:
+**Utility**: Garrison troops, decorate/level up troops
 
-Armory
+
+## Armory
+**Description**: Responsible for 
+**Requirement**:
+**Utility**: Build equipment
+**Upgrades**: 
 
 Forge/Smith
 
-Apothecary
+## Apothecary
+**Description**: 
+**Requirement**: 
+**Utility**: Medicine
+**Upgrades**: 
 
-Barracks
+## Barracks
 
