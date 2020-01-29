@@ -1,3 +1,6 @@
 Data types that we want, feel free to add ideas:
-Weapon (Name, type, base damage)
-Player Stats (Health)
+<br>
+<ul>
+<li>Weapon (Name, type, base damage)</li>
+<li>Player Stats (Health)</li>
+</ul>
