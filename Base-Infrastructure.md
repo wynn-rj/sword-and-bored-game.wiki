@@ -4,6 +4,10 @@ Buildings follow a tier system. There are three tiers of buildings (I, II, and I
 
 Once, the main building's tier is upgraded, the Player can start to build buildings of the next tier. For example, say there exists a Granary building of tier II. A Granary can only be built once the main building is tier II.
 
+Furthermore, each individual building can be upgraded 3 times to offer greater benefits. In a way, each building follows its own tier system. As the Granary gets upgraded, its level of food production will increase.
+
+NOTE: The Player can build multiple buildings of the same type. If the Player chooses, they could have seven Granaries in their base.
+
 
 # List of all Buildings:
 
