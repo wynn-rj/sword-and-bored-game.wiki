@@ -1,3 +1,7 @@
+# Base Infrastructure
+
+
+
 # Building System
 
 Buildings follow a tier system. There are three tiers of buildings (I, II, and III). At the start of the game, the Player's base consists only of the main building/base. This main building is a tier I building. The buildings the player can build is based off the tier of this main building. Thus, at the start of the game, a player can only build tier I buildings.
