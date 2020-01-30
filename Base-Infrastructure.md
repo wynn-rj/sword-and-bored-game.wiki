@@ -7,6 +7,12 @@ Once, the main building's tier is upgraded, the Player can start to build buildi
 
 # List of all Buildings:
 
+## Tier I
+
+## Tier II
+
+## Tier III
+
 ## Template
 **Description**: N/A 
 
